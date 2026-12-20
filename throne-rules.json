@@ -1,1 +1,1 @@
-{"default_outbound":"proxy","kind":"throne-route-profile","name":"Anton","rules":[{"action":"route","name":"Simple Process Name Proxy","outbound":"proxy","process_name":["BvSsh.exe"],"type":"simple_process_name_proxy"}],"v":1}
+throne://route/eyJkZWZhdWx0X291dGJvdW5kIjoicHJveHkiLCJraW5kIjoidGhyb25lLXJvdXRlLXByb2ZpbGUiLCJuYW1lIjoiQW50b24iLCJydWxlcyI6W3siYWN0aW9uIjoicm91dGUiLCJuYW1lIjoiU2ltcGxlIFByb2Nlc3MgTmFtZSBQcm94eSIsIm91dGJvdW5kIjoicHJveHkiLCJwcm9jZXNzX25hbWUiOlsiQnZTc2guZXhlIl0sInR5cGUiOiJzaW1wbGVfcHJvY2Vzc19uYW1lX3Byb3h5In1dLCJ2IjoxfQ
